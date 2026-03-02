@@ -1,0 +1,28 @@
+.footer {
+    color: var(--BF);
+    font-size: 22px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 80px;
+    }
+
+    &__contact {
+        display: flex;
+        gap: 50px;
+    }
+
+    @media screen and (max-width: 1366px) {
+        font-size: 18px;
+    }
+
+    @media screen and (max-width: 768px) {
+        &__wrapper {
+            padding: 20px 50px;
+        }
+    }
+}

@@ -1,20 +1,52 @@
 .promo {
     width: 100%;
     font-size: 22px;
+    line-height: 26px;
     color: var(--BF);
-    
+
     &__img {
         display: flex;
         justify-content: end;
         height: 100vh;
         background: url('/src/assets/img/main/backgr.png') center center / cover no-repeat;
     }
+
     &__descr {
-        padding-right: 80px;
-        padding-top: 40vh;
+        position: absolute;
+        width: 25vw;
+        right: 80px;
+        bottom: 20vh;
     }
+
     p {
-        width: 480px;
-        line-height: 26px;
+        line-height: inherit;
+    }
+
+    @media screen and (max-width: 1366px) {
+        font-size: 17px;
+        line-height: 22px;
+
+        &__descr {
+            width: 25vw;
+            bottom: 15vh;
+        }
+    }
+
+    @media screen and (max-width: 1024px) {
+        font-size: 15px;
+
+        &__descr {
+            right: 70px;
+            bottom: 10vh;
+        }
+    }
+    @media screen and (max-width: 768px) {
+        font-size: 14px;
+        line-height: 16px;
+        &__descr {
+            width: 26vw;
+            right: 25px;
+            bottom: 10vh;
+        }
     }
 }

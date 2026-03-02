@@ -12,35 +12,68 @@
     <header class="header">
         <div class="container">
             <div class="header__wrapper">
-                <a href="#"><img src="/src/assets/img/logo.png" alt=""></a>
+                <a href="#" class="header__logo"><img src="/src/assets/img/logo.png" alt=""></a>
 
                 <nav class="header__nav">
-                    <ul>
+                    <ul class="header__menu">
                         <li><a href="#">Über uns</a></li>
                         <li><a href="#">Unser Konzept</a></li>
-                        <li>Unsere Tätigkeit</li>
-                        <li>Kooperation</li>
+                        <li class="header__menu-item">
+                            <div class="header__submenu">
+                                <span>Unsere Tätigkeit</span><span class="header__arrow"></span>
+                            </div>
+                            <ul class="header__submenu-items">
+                                <li><a href="#">Veranstaltungskalender</a></li>
+                                <li><a href="#">Publikationen</a></li>
+                                <li><a href="#">Individuelle Beratung</a></li>
+                                <li><a href="#">Fotoarchiv</a></li>
+                            </ul>
+                        </li>
+                        <li class="header__menu-item">
+                            <div class="header__submenu">
+                                <span>Kooperation</span><span class="header__arrow"></span>
+                            </div>
+                            <ul class="header__submenu-items">
+                                <li><a href="#">Möglichkeiten mitzumachen</a></li>
+                                <li><a href="#">Spende</a></li>
+                                <li><a href="#">Kontakt</a></li>
+                            </ul>
+                        </li>
+                        <li class="header__menu-item">
+                            <div class="header__submenu">
+                                <span> DE </span><span class="header__arrow"></span>
+                            </div>
+                            <ul class="header__submenu-items">
+                                <li><a href="#">EN</a></li>
+                                <li><a href="#">RU</a></li>
+                                <li><a href="#">UK</a></li>
+                            </ul>
+                        </li>
                     </ul>
                 </nav>
 
                 <div class="header__tech">
-                    <span>DE</span>
-                    <svg viewBox="0 0 36 37" xmlns="http://www.w3.org/2000/svg"
-                        xmlns:xlink="http://www.w3.org/1999/xlink" width="36.000000" height="37.000000" fill="none"
-                        customFrame="#000000">
-                        <defs>
-                            <image id="image_0" width="30.000000" height="31.000000"
-                                xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAfCAYAAADwbH0HAAAABHNCSVQICAgIfAhkiAAAA7BJREFUSIm9l2toW2UYx3/Pe07qerXecA5Wqmwiugky3WSIUsdE23S1IBH0w0zrNtig033Q2owR3ZYu4EcHXtrEgQzLvMXM4ReFCe4iOLEb4od6YYyC6LysWdM0OefxS1PSuiZv6tj/03ne8/yfX97D+/4hQpX6JLFvuSum1VeuN4pBvEkV50JneODHauaIbWM6GbtLlDZF7wfuBppn/FlgTJRTipzo7B04eVXA6Xf3b8DXF0CeAByLmacEDgZ7Iu8tCpx+K3qzBAIHFUIWsCvpOOrs7Ozt/94anDq0/17jkQZaFgktyhfh2WA48n5F8GfJ11b76pwGav8ntAQizwV7Bg4tCD6WiN3ioWNA09WCFmV8faTj+d1fzdalLz30oyqgk6BHFd4GeQP4oFyzbySVGo43Fmu3+JBO7n8G5SErpDKqrtO5aXP/+eLS50PRG/Mm8FQZV7ND4QCwA2Z2rKqCcsAKCviObC+FAuSkNl/x9wrbU8PxZTCz43Qi9rgIyy25F3N1S84Ui3Qy1o5qN3iN5UxFORR6gb1uajjeKOS7qwgxveOv+sJsobpHYB2oldkXNh17J550HcmvVsyDlsZLIKOlCwJngKUCqtBaaYDAfb7rrTVgVipqFRSqsivbsCS4ZuvW2R07mcYXs9n8KhG6bWYADr7eYxRuFWiwcgjnQqFdWRGZ/TztfX250I5oRsSfsASjwm0uUINd+OOjjx5NDP7eEe7/pQhPDQ2ucI3e5Hv6mPUxUXVdVHMIniU8pvjhI0deXQVMAzjGf92HLvuzCYjJGdBx4JK9S+dcG52XflZc1V+Nr84PwFgVtsy8hVyV3MueYdQ0XcidVfiySvPiJfp13bTzjWmLRgvqcPiacZGRjdv6/zEAXZsjo8Dxa8D9u578YSg9GOrstLIqfigUnS6pC2W651pFI23h6BTMC+h0Yl8c5KUK/p/kOvOAuVg/mVn6p9ZOBEYQnrTgnuzsiawvFnOuQmfP7pdBKh20Fp32v/UaJs7WZgKjCBstoOO+NzdS3fkdDTLdkdHAF8D6+e9mFEC53QI2C0VkQ9eWgd9KF/9z+dvC0alsw8qHET6sYvhCOuF47ror/csoG3SfJmLbBN0DLKsSOCVKLNgb2btQQ8WETQ3HG43JbwF5GmVthfbzCCOi5s1gzys/l2usJtpJDQ2uMMZbIyp3ItygQg2qlxEZV/S0O9H0XXtfn1WEVgUG+Dg52FrjeS0qplmFGiOSwff+qDOFc8U7aqN/AS/GUieNwa8bAAAAAElFTkSuQmCC" />
-                            <pattern id="pattern_0" width="1.000000" height="1.000000" image-fill-type="fill"
-                                patternContentUnits="objectBoundingBox">
-                                <use transform="matrix(0.0333333,0,0,0.0324324,0,-0.00270271)" xlink:href="#image_0" />
-                            </pattern>
-                        </defs>
-                        <rect id="_Группа_ 1" width="36.000000" height="37.000000" x="0.000000" y="0.000000"
-                            fill="url(#pattern_0)" />
-                    </svg>
+                    <a href="#">
+                        <svg viewBox="0 0 36 37" xmlns="http://www.w3.org/2000/svg"
+                            xmlns:xlink="http://www.w3.org/1999/xlink" width="36.000000" height="37.000000" fill="none"
+                            customFrame="#000000">
+                            <defs>
+                                <image id="image_0" width="30.000000" height="31.000000"
+                                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAfCAYAAADwbH0HAAAABHNCSVQICAgIfAhkiAAAA7BJREFUSIm9l2toW2UYx3/Pe07qerXecA5Wqmwiugky3WSIUsdE23S1IBH0w0zrNtig033Q2owR3ZYu4EcHXtrEgQzLvMXM4ReFCe4iOLEb4od6YYyC6LysWdM0OefxS1PSuiZv6tj/03ne8/yfX97D+/4hQpX6JLFvuSum1VeuN4pBvEkV50JneODHauaIbWM6GbtLlDZF7wfuBppn/FlgTJRTipzo7B04eVXA6Xf3b8DXF0CeAByLmacEDgZ7Iu8tCpx+K3qzBAIHFUIWsCvpOOrs7Ozt/94anDq0/17jkQZaFgktyhfh2WA48n5F8GfJ11b76pwGav8ntAQizwV7Bg4tCD6WiN3ioWNA09WCFmV8faTj+d1fzdalLz30oyqgk6BHFd4GeQP4oFyzbySVGo43Fmu3+JBO7n8G5SErpDKqrtO5aXP/+eLS50PRG/Mm8FQZV7ND4QCwA2Z2rKqCcsAKCviObC+FAuSkNl/x9wrbU8PxZTCz43Qi9rgIyy25F3N1S84Ui3Qy1o5qN3iN5UxFORR6gb1uajjeKOS7qwgxveOv+sJsobpHYB2oldkXNh17J550HcmvVsyDlsZLIKOlCwJngKUCqtBaaYDAfb7rrTVgVipqFRSqsivbsCS4ZuvW2R07mcYXs9n8KhG6bWYADr7eYxRuFWiwcgjnQqFdWRGZ/TztfX250I5oRsSfsASjwm0uUINd+OOjjx5NDP7eEe7/pQhPDQ2ucI3e5Hv6mPUxUXVdVHMIniU8pvjhI0deXQVMAzjGf92HLvuzCYjJGdBx4JK9S+dcG52XflZc1V+Nr84PwFgVtsy8hVyV3MueYdQ0XcidVfiySvPiJfp13bTzjWmLRgvqcPiacZGRjdv6/zEAXZsjo8Dxa8D9u578YSg9GOrstLIqfigUnS6pC2W651pFI23h6BTMC+h0Yl8c5KUK/p/kOvOAuVg/mVn6p9ZOBEYQnrTgnuzsiawvFnOuQmfP7pdBKh20Fp32v/UaJs7WZgKjCBstoOO+NzdS3fkdDTLdkdHAF8D6+e9mFEC53QI2C0VkQ9eWgd9KF/9z+dvC0alsw8qHET6sYvhCOuF47ror/csoG3SfJmLbBN0DLKsSOCVKLNgb2btQQ8WETQ3HG43JbwF5GmVthfbzCCOi5s1gzys/l2usJtpJDQ2uMMZbIyp3ItygQg2qlxEZV/S0O9H0XXtfn1WEVgUG+Dg52FrjeS0qplmFGiOSwff+qDOFc8U7aqN/AS/GUieNwa8bAAAAAElFTkSuQmCC" />
+                                <pattern id="pattern_0" width="1.000000" height="1.000000" image-fill-type="fill"
+                                    patternContentUnits="objectBoundingBox">
+                                    <use transform="matrix(0.0333333,0,0,0.0324324,0,-0.00270271)"
+                                        xlink:href="#image_0" />
+                                </pattern>
+                            </defs>
+                            <rect id="_Группа_ 1" width="36.000000" height="37.000000" x="0.000000" y="0.000000"
+                                fill="url(#pattern_0)" />
+                        </svg>
+                    </a>
 
                 </div>
+
+                <div class="header__hambugger"><span></span><span></span><span></span></div>
             </div>
         </div>
     </header>
@@ -60,6 +93,18 @@
             </div>
         </div>
     </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <a href="#"><span>Impressum</span></a>
+                <div class="footer__contact">
+                    <a href="#"><span>Datenschutzerklarung</span></a>
+                    <a href="#"><span>Kontakt</span></a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <script type="module" src="/src/js/main.js"></script>
 </body>

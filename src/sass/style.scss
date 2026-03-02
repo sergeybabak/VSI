@@ -2,7 +2,8 @@
 @use '/src/sass/base/fonts';
 @use '/src/sass/base/variables';
 
-@use '/src/sass/base/global';
-
 @use '/src/sass/blocks/header';
 @use '/src/sass/blocks/main/promo';
+@use '/src/sass/blocks/footer';
+
+@use '/src/sass/base/global';
