@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VSI - Kontakt</title>
+</head>
+
+<body class="preload" data-page="contact">
+
+    <div class="overlay not-visible"></div>
+
+    {{> header }}
+
+    <div class="contact__img">
+        <img src="/src/assets/img/contact/background.png" alt="contactPromoImg">
+    </div>
+
+    <section class="h1">
+        <div class="h1__wrapper">
+            <span class="h1__line"></span>
+            <h1 class="h1__text">KONTAKT</h1>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <div class="container__padding">
+                <div class="contact__wrapper">
+                    <div class="possibilities__form">
+                        <div class="contact__address">
+                            <span>Verein der sozialen Innovationen</span>
+                            <span>Schönbrunner Str. 121 / 10–12, 1050 Wien, Österreich</span>
+                            <span>Tel. : +43 699 1610 2973</span>
+                            <span>E-Mail: office@osi-society.org</span>
+                        </div>
+                        <label for="name" class="possibilities__label">Name</label>
+                        <input type="text" id="name" name="name" class="possibilities__input">
+                        <label for="email" class="possibilities__label">E-mail</label>
+                        <input type="text" id="email" name="email" class="possibilities__input">
+                        <label for="phone" class="possibilities__label">Telefon</label>
+                        <input type="text" id="phone" name="phone" class="possibilities__input">
+                        <label for="organ" class="possibilities__label">Organisation</label>
+                        <input type="text" id="organ" name="organ" class="possibilities__input">
+                        <label for="message" class="possibilities__label">Ihre Nachricht</label>
+                        <textarea id="message" name="message" rows="6" class="possibilities__input"></textarea>
+                        <button type="submit" class="possibilities__btn">Senden</button>
+                    </div>
+
+                    <div class="contact__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2660.1664807750567!2d16.32858561249159!3d48.18414377112874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476da8170dac4e49%3A0x715d9297cf684704!2sZSI%20-%20Zentrum%20f%20Soziale%20Innovation!5e0!3m2!1sru!2sua!4v1773662971453!5m2!1sru!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{> footer}}
+    <div class="footer__box"></div>
+
+    <script type="module" src="/src/js/main.js"></script>
+</body>
+
+</html>

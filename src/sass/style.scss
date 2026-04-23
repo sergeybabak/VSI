@@ -4,6 +4,22 @@
 
 @use '/src/sass/blocks/header';
 @use '/src/sass/blocks/main/promo';
+
+@use '/src/sass/blocks/konzept/problem';
+@use '/src/sass/blocks/konzept/importance';
+@use '/src/sass/blocks/possibilities/possibilities';
+@use '/src/sass/blocks/contact/contact';
+@use '/src/sass/blocks/about/about';
+@use '/src/sass/blocks/politic/politic';
+@use '/src/sass/blocks/impressum/impressum';
+@use '/src/sass/blocks/individual/individual.scss';
+@use '/src/sass/blocks/activities/goals';
+@use '/src/sass/blocks/activities/financed';
+@use '/src/sass/blocks/calendar/calendar.scss';
+@use '/src/sass/blocks/publications/publications';
+@use '/src/sass/blocks/photoarchive/photoarchive';
+@use '/src/sass/blocks/donation/donation';
+
 @use '/src/sass/blocks/footer';
 
 @use '/src/sass/base/global';

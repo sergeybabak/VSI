@@ -1,13 +1,9 @@
 :root {
   --BF: #BFAA91;
   --DC: #DCD2C6;
-  --Orange70: #FF9E66;
-  --Orange75: #FFAE80;
-  --Orange80: #FFBE99;
-  --Orange90: #FFDECC;
-  --Orange95: #FFEFE5;
-  --Orange97: #FFF5F0;
-  --Orange99: #FFFCFA;
+  --B3: #B39E85;
+  --AB: #AB9680;
+  --FC: #FCFAF8;
 
 // #202020
 // #404040
@@ -18,15 +14,6 @@
 // #dfdfdf
 // #ffffff
 // #B39E85
-
-  --Grey10: #1A1A1A;
-  --Grey15: #262626;
-  --Grey20: #333333;
-  --Grey30: #4C4C4D;
-  --Grey35: #59595A;
-  --Grey40: #656567;
-  --Grey60: #98989A;
-  --Grey70: #B3B3B3;
 }
 // переменные для контейнера (паддинги и ширина)
 $breakpoints: (

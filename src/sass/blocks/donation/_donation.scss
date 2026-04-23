@@ -1,0 +1,54 @@
+.donation {
+    &__img {
+        background: url('/src/assets/img/donation/donation_img.png') center 100% no-repeat;
+        background-size: contain;
+        aspect-ratio: 1920 / 824;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+
+    @media screen and (max-width: 1024px) {
+        &__img {
+            background-size: cover;
+            aspect-ratio: 1024 / 710;
+        }
+    }
+
+}
+
+.preload>.donation_h1 {
+    padding-top: 0;
+    transform: translateY(-50%);
+    // margin-top: -142px;
+}
+
+.checkbox {
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+    margin-top: 20px;
+
+    input {
+        width: 30px;
+        height: 30px;
+    }
+
+    span {
+        margin: 0;
+    }
+    a {
+        text-decoration: underline;
+    }
+
+    @media screen and (max-width: 360px) {
+        span {
+            font-size: 16px;
+        }
+    }
+}

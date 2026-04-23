@@ -1,0 +1,157 @@
+.possibilities {
+    &__img {
+        width: 100%;
+        max-height: 731px;
+
+        img {
+            width: 100%;
+        }
+    }
+
+    &__wrapper {
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 270px;
+    }
+
+    &__descr {
+        font-size: 20px;
+    }
+
+    h2,
+    &__title {
+        font-size: 34px;
+        font-family: 'FiraSans';
+        text-transform: uppercase;
+    }
+
+    &__title {
+        margin-top: 20px;
+        font-size: 30px;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+
+        span {
+            font-size: 24px;
+        }
+    }
+
+    &__label {
+        margin: 20px 0 15px 0;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    &__input {
+        padding: 16px;
+        background: var(--FC);
+        border: 1px solid rgba(179, 158, 133, 1);
+        outline: none;
+        font-size: 20px;
+
+        &:focus {
+            border: 3px solid rgba(179, 158, 133, 1);
+        }
+    }
+
+    &__btn {
+        margin-top: 30px;
+        padding: 11px 32px;
+        width: fit-content;
+        background: var(--B3);
+        border: none;
+        color: white;
+        font-size: 22px;
+    }
+
+    @media screen and (max-width: 1366px) {
+        h2 {
+            font-size: 30px;
+        }
+
+        &__wrapper {
+            gap: 50px;
+        }
+        &__descr {
+            font-size: 17px;
+        }
+        &__title {
+            font-size: 28px;
+        }
+        &__label {
+            font-size: 18px;
+        }
+        &__input {
+            font-size: 17px;
+            padding: 6px 16px;
+        }
+    }
+    @media screen and (max-width: 1280px) {
+        &__wrapper {
+            grid-template-columns: 100%;
+        }
+        &__input {
+            max-width: 862px;
+        }
+    }
+
+    @media screen and (max-width: 1024px) {
+        &__wrapper {
+            margin-top: 20px;
+        }
+    }
+    @media screen and (max-width: 768px) {
+        &__img {
+            overflow: hidden;
+            height: 547px;
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            background: url('/src/assets/img/possibilities/possibilitiesPromo.png') center top  no-repeat;
+            background-size: 220%;
+            img {
+                // scale: 0.8;
+                display: none;
+                width: auto;
+            }
+        }
+        &__wrapper {
+            gap: 40px;
+        }
+        &__descr {
+            font-size: 16px;
+        }
+        &__title {
+            font-size: 26px;
+        }
+        &__form {
+            span {
+                font-size: 18px;
+            }
+        }
+    }
+    @media screen and (max-width: 360px) {
+        margin-top: 50px;
+        &__img {
+            height: 392px;
+            background-size: 330%;
+        }
+        h2 {
+            font-size: 22px;
+        }
+        &__descr {
+            font-size: 15px;
+        }
+        &__title {
+            font-size: 18px;
+        }
+        &__label {
+            font-size: 15px;
+            margin: 10px 0;
+        }
+    }
+}

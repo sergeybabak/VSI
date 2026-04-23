@@ -1,0 +1,52 @@
+.impressum {
+    &__wrapper {
+        max-width: 1034px;
+        margin: 65px auto 0 auto;
+        text-align: center;
+        font-size: 22px;
+    }
+
+    &__title {
+        margin-bottom: 65px;
+    }
+
+    &__footer {
+        margin-top: 65px;
+    }
+
+    @media screen and (max-width: 1366px) {
+        &__wrapper {
+            font-size: 20px;
+            max-width: 605px;
+        }
+
+        &__title {
+            margin-bottom: 40px;
+        }
+
+        &__footer {
+            margin-top: 40px;
+        }
+    }
+
+    @media screen and (max-width: 1280px) {
+        &__wrapper {
+            font-size: 18px;
+        }
+
+        &__title {
+            margin-bottom: 30px;
+        }
+
+        &__footer {
+            margin-top: 0;
+        }
+    }
+
+    @media screen and (max-width: 360px) {
+        &__wrapper {
+            text-align: left;
+            font-size: 18px;
+        }
+    }
+}

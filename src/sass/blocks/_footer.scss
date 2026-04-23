@@ -16,13 +16,45 @@
         gap: 50px;
     }
 
+    &__box {
+        width: 100%;
+        height: 70px;
+    }
+
     @media screen and (max-width: 1366px) {
         font-size: 18px;
+    }
+
+    @media screen and (max-width: 1024px) {
+        &__box {
+            height: 76px;
+        }
     }
 
     @media screen and (max-width: 768px) {
         &__wrapper {
             padding: 20px 50px;
+        }
+        &__box {
+            height: 68px;
+        }
+    }
+
+    @media screen and (max-width: 360px) {
+        font-size: 18px;
+
+        &__wrapper,
+        &__contact {
+            flex-direction: column;
+            gap: 25px;
+            text-align: center;
+        }
+
+        &__wrapper {
+            padding: 20px 17px 50px 17px;
+        }
+        &__box {
+            height: 213px;
         }
     }
 }

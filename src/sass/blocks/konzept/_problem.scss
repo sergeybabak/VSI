@@ -1,0 +1,101 @@
+.problem {
+    &__wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 93px;
+        padding: 75px 80px;
+    }
+
+    &__img {
+        width: 100%;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+        color: var(--AB);
+        font-size: 22px;
+        line-height: 26px;
+        padding-right: 15%;
+
+        ul {
+            margin-top: 30px;
+        }
+
+        li {
+            list-style: disc;
+            margin-bottom: 8px;
+        }
+    }
+
+    @media screen and (max-width: 1366px) {
+        &__wrapper {
+            gap: 50px;
+        }
+
+        img {
+            min-height: 753px;
+        }
+
+        &__text {
+            font-size: 17px;
+            line-height: 20px;
+            padding-right: 0;
+            gap: 40px;
+        }
+    }
+
+    @media screen and (max-width: 1024px) {
+        &__wrapper {
+            gap: 23px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        &__wrapper {
+            padding: 50px 60px;
+        }
+
+        &__text {
+            font-size: 16px;
+        }
+    }
+
+    @media screen and (max-width: 360px) {
+        &__wrapper {
+            grid-template-columns: 100%;
+            padding: 30px 0 60px 0;
+        }
+
+        &__img {
+            height: 400px;
+            display: flex;
+            align-items: end;
+            justify-content: center;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        &__text {
+            padding: 0 15px;
+
+            ul {
+                padding-left: 20px;
+            }
+        }
+
+        &__title {
+            font-size: 18px;
+        }
+    }
+}

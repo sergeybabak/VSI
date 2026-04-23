@@ -1,0 +1,102 @@
+.about {
+    margin-top: 40px;
+    &__wrapper {
+        max-width: 712px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    &__title {
+        font-family: 'FiraSans';
+        font-size: 38px;
+    }
+    &__text {
+        margin-top: 35px;
+        font-size: 22px;
+    }
+    &__cardtitle {
+        margin-top: 60px;
+    }
+    &__card {
+        margin-top: 50px;
+    }
+    &__img {
+        width: 223px;
+        height: 295px;
+        overflow: hidden;
+        img {
+            width: 100%;
+        }
+    }
+    &__descr {
+        margin-top: 30px;
+        font-size: 22px;
+        font-weight: 700;
+        span {
+            margin-top: 6px;
+            display: block;
+        }
+    }
+
+    @media screen and (max-width: 1366px) {
+        &__wrapper {
+            max-width: 616px;
+        }
+        &__title {
+            font-size: 32px;
+        }
+        &__text {
+            font-size: 17px;
+        }
+    }
+    @media screen and (max-width: 1024px) {
+        &__wrapper {
+            max-width: 644px;
+        }
+        &__descr {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+        &__card1 {
+            margin-top: 20px;
+        }
+    }
+    @media screen and (max-width: 768px) {
+        &__wrapper {
+            max-width: 503px;
+        }
+        &__title {
+            font-size: 32px;
+        }
+    }
+    @media screen and (max-width: 360px) {
+        
+        &__wrapper {
+            max-width: auto;
+            width: 100%;
+            text-align: left;
+        }
+        &__text {
+            margin-top: 16px;
+            font-size: 16px;
+        }
+        &__title {
+            font-size: 32px;
+        }
+        &__cardtitle {
+            margin-top: 40px;
+        }
+        &__card {
+            margin-top: 40px;
+        }
+        &__card1 {
+            margin-top: 17px;
+        }
+        &__img {
+            width: 100%;
+            height: auto;
+        }
+        &__descr {
+            font-size: 16px;
+        }
+    }
+}

@@ -1,0 +1,167 @@
+.financed {
+    margin-top: 70px;
+
+    &__title {
+        font-family: 'FiraSans';
+        font-size: 38px;
+    }
+
+    &__list {
+        margin-top: 25px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px 50px;
+        font-size: 22px;
+        list-style: disc;
+
+        & li {
+            list-style: disc;
+        }
+    }
+
+    &__cards {
+        margin-top: 60px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 60px 30px;
+        // justify-content: center;
+        // align-items: center;
+    }
+
+    &__card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 40px;
+
+        &-img {
+            width: 100%;
+            object-fit: cover;
+            overflow: hidden;
+            // height: 100%;
+
+            img {
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+
+        &:nth-child(4) {
+            grid-column: 2;
+        }
+
+        span {
+            font-size: 15px;
+            font-weight: 200;
+        }
+
+
+
+        &-title {
+            font-family: 'FiraSans';
+            font-size: clamp(16px, 6cqi, 40px);
+            // font-size: 40px;
+            text-transform: uppercase;
+        }
+
+        &-text {
+            margin-top: 10px;
+            font-size: 22px;
+        }
+
+        &-btn {
+            margin-top: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 114px;
+            height: 50px;
+            background: var(--B3);
+            color: #fff;
+            font-size: 22px;
+        }
+    }
+
+    &__descr {
+        flex: 1 1;
+        container-type: inline-size;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    @media screen and (max-width: 1366px) {
+        margin-top: 30px;
+        &__title {
+            font-size: 32px;
+        }
+        &__list {
+            font-size: 17px;
+        }
+        &__cards {
+            grid-template-columns: repeat(2, 1fr);
+            &:nth-child(4) {
+                grid-column: auto;
+            }
+        }
+    }
+    @media screen and (max-width: 1280px) {
+        &__title {
+            font-size: 30px;
+        }
+        &__list {
+            display: block;
+            li {
+                margin-top: 20px;
+            }
+        }
+        &__cards {
+            margin-top: 30px;
+        }
+        &__card {
+            font-size: 17px;
+            span {
+                font-size: 15px;
+            }
+            &-btn {
+                margin-top: 30px;
+            }
+        }
+    }
+    @media screen and (max-width: 768px) {
+        &__cards {
+            gap: 55px 5px ;
+        }
+    }
+    @media screen and (max-width: 360px) {
+        margin-top: 40px;
+        &__title {
+            font-size: 26px;
+        }
+        &__list {
+            font-size: 16px;
+            li {
+                margin-left: 10px;
+            }
+        }
+        &__cards {
+            grid-template-columns: 100%;
+            gap: 30px;
+        }
+        &__card {
+            &-title {
+                font-size: 22px;
+            }
+            &-text {
+                font-size: 16px;
+            }
+            &-btn {
+                margin-top: 20px;
+            }
+            &:nth-child(4) {
+            grid-column: 1;
+        }
+        }
+    }
+}

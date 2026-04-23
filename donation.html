@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VSI - Möglichkeiten mitzumachen</title>
+</head>
+
+<body class="preload" data-page="donation">
+
+    <div class="overlay not-visible"></div>
+
+    {{> header }}
+
+
+    <div class="container">
+        <div class="donation__img"></div>
+        <!-- <img src="/src/assets/img/donation/donation_img.png" alt="donationImg"> -->
+    </div>
+
+    <section class="h1 donation_h1">
+        <div class="h1__wrapper">
+            <span class="h1__line"></span>
+            <h1 class="h1__text">SPENDE</h1>
+        </div>
+    </section>
+
+    <section class="donation">
+        <div class="container">
+            <div class="container__padding">
+                <div class="donation__form">
+                    <label for="betrag" class="possibilities__label">Betrag*</label>
+                    <input type="text" id="betrag" name="betrag" class="possibilities__input">
+                    <label for="vorname" class="possibilities__label">Vorname*</label>
+                    <input type="text" id="vorname" name="vorname" class="possibilities__input">
+                    <label for="nachname" class="possibilities__label">Nachname*</label>
+                    <input type="text" id="nachname" name="nachname" class="possibilities__input">
+                    <label for="anschrift" class="possibilities__label">Anschrift</label>
+                    <input type="text" id="anschrift" name="anschrift" class="possibilities__input">
+                    <label for="plz" class="possibilities__label">PLZ</label>
+                    <input type="text" id="plz" name="plz" class="possibilities__input">
+                    <label for="ort" class="possibilities__label">Ort</label>
+                    <input type="text" id="ort" name="ort" class="possibilities__input">
+                    <label for="land" class="possibilities__label">Land*</label>
+                    <input type="text" id="land" name="land" class="possibilities__input">
+                    <label for="email" class="possibilities__label">E-Mail*</label>
+                    <input type="text" id="email" name="email" class="possibilities__input">
+                    <label for="telefon" class="possibilities__label">Telefon</label>
+                    <input type="text" id="telefon" name="telefon" class="possibilities__input">
+
+                    <label class="checkbox">
+                        <input type="checkbox" name="agree" />
+                        <span class="possibilities__label">Ich habe die <a href="#">Allgemeinen Geschäftsbedingungen</a> gelesen und akzeptiere diese.</span>
+                    </label>
+
+                    <button type="submit" class="possibilities__btn">Senden</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <div class="possibilities__form">
+        <label for="name" class="possibilities__label">Name</label>
+        <input type="text" id="name" name="name" class="possibilities__input">
+        <label for="email" class="possibilities__label">E-mail</label>
+        <input type="text" id="email" name="email" class="possibilities__input">
+        <label for="phone" class="possibilities__label">Telefon</label>
+        <input type="text" id="phone" name="phone" class="possibilities__input">
+        <label for="organ" class="possibilities__label">Organisation</label>
+        <input type="text" id="organ" name="organ" class="possibilities__input">
+        <label for="message" class="possibilities__label">Ihre Nachricht</label>
+        <textarea id="message" name="message" rows="6" class="possibilities__input"></textarea>
+        
+    </div> -->
+
+    {{> footer}}
+    <div class="footer__box"></div>
+
+    <script type="module" src="/src/js/main.js"></script>
+</body>
+
+</html>

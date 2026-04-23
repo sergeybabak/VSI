@@ -6,8 +6,15 @@
     width: 100%;
     z-index: 1;
 
-    &__wrapper {
+    &__full {
+        display: flex;
+        width: 100%;
         padding: 35px 80px;
+    }
+
+    &__wrapper {
+        flex: 1;
+
         display: grid;
         grid-template-columns: auto 1fr auto;
         align-items: start;
@@ -99,12 +106,12 @@
 
 
 
-    &__tech {
-        display: flex;
-        gap: 88px;
-    }
+    // &__tech {
+    //     display: flex;
+    //     gap: 88px;
+    // }
 
-    &__hambugger {
+    &__hamburger {
         // display: flex;
         flex-direction: column;
         gap: 6px;
@@ -118,12 +125,44 @@
             background: var(--BF);
         }
     }
+    &__mobile {
+        display: none;
+    }
+    &__close {
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        span {
+            display: block;
+            width: 20px;
+            height: 2px;
+            background: black;
+            &:first-child {
+                transform: translateY(12px) rotate(-45deg);
+            }
+            &:last-child {
+                transform: translateY(10px) rotate(45deg);
+            }
+        }
+    }
+
+    &__box {
+        height: 70px;
+    }
 
     @media screen and (max-width: 1366px) {
         font-size: 18px;
 
+        &__menu {
+            grid-template-columns: .8fr .8fr 1fr 1fr auto;
+        }
+
         &__menusub {
             font-size: 16px;
+        }
+
+        &__nav {
+            padding: 0 50px;
         }
 
         &__submenu {
@@ -141,22 +180,112 @@
         }
     }
 
+    @media screen and (max-width: 1280px) {
+        &__submenu {
+            &-items {
+                font-size: 18px;
+            }
+        }
+    }
+
+    @media screen and (max-width: 1024px) {
+        &__nav {
+            padding: 0 30px;
+        }
+
+        &__submenu {
+            &-items {
+                font-size: 14px;
+            }
+        }
+    }
+
     @media screen and (max-width: 768px) {
-        &__wrapper {
+        &__full {
             padding: 30px 50px;
             grid-template-columns: 1fr auto;
         }
 
-        &__nav {
+        &__facebook {
             display: none;
         }
 
-        &__tech {
-            display: none;
+        &__wrapper {
+            grid-template-columns: 1fr;
         }
 
-        &__hambugger {
+        &__menu {
+            position: absolute;
+            top: 0;
+            left: -100%;
+            padding: 20px 60px 40px 60px;
+            grid-template-columns: 1fr;
+            justify-items: start;
+            background: var(--B3);
+            color: black;
+            width: 100%;
+            transition: all 1s;
+
+            &-item {
+                width: 100%;
+                padding: 20px 0;
+                border-bottom: 1px solid black;
+                text-align: left;
+
+                &:hover>.header__submenu>.header__arrow {
+                    border-bottom: none;
+                    border-top: 10px solid black;
+                }
+                &:hover>.header__submenu {
+                    padding-bottom: 10px;
+                    border-bottom: 1px solid black;
+                }
+            }
+        }
+
+        &__submenu {
+            width: 100%;
+            flex-direction: row;
+
+            &-name {
+                flex: 1;
+            }
+
+            &-items li {
+                background: var(--B3);
+                text-align: left;
+                // padding: 10px 0 0 0;
+            }
+        }
+
+        &__arrow {
+            border-bottom: 10px solid black;
+            left: 0;
+            transform: none;
+
+            &.rotate-arrow {
+                border-bottom: none;
+                border-top: 10px solid black;
+            }
+        }
+
+        &__hamburger {
             display: flex;
+        }
+        &__mobile {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+
+    @media screen and (max-width: 360px) {
+        font-size: 16px;
+        &__full {
+            padding: 30px 17px;
+        }
+        &__menu {
+            padding: 20px 17px 40px 17px;
         }
     }
 }

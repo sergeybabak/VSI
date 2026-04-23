@@ -1,0 +1,184 @@
+.individual {
+    margin-top: 20px;
+    &__wrapper, &__block {
+        display: grid;
+        grid-template-columns: auto 42%;
+        gap: 130px;
+    }
+    &__text {
+        font-size: 22px;
+    }
+    &__title {
+        font-family: 'FiraSans';
+        font-size: 38px;
+        text-transform: uppercase;
+    }
+    &__subtitle {
+        margin-top: 20px;
+        font-family: 'FiraSans';
+        font-size: 36px;
+    }
+    &__img {
+        img {
+            width: 100%;
+        }
+    }
+
+    &__cards {
+        margin-top: 15px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+
+    &__consultants {
+        margin-top: 30px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    &__photo {
+        max-width: 273px;
+        height: 206px;
+        background: var(--B3);
+    }
+    &__consultant {
+        font-size: 18px;
+        span {
+            display: block;
+            font-weight: 700;
+            margin-top: 25px;
+        }
+    }
+
+    &__form {
+        margin-top: 30px;
+    }
+
+    @media screen and (max-width: 1366px) {
+        margin-top: 0;
+        &__wrapper {
+            grid-template-columns: auto 45%;
+            gap: 30px;
+        }
+        &__text {
+            font-size: 17px;
+        }
+        &__title {
+            font-size: 32px;
+        }
+        &__subtitle {
+            font-size: 30px;
+        }
+        &__block {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        &__cards {
+            gap: 50px;
+            font-size: 17px;
+        }
+        &__consultants {
+            margin-top: 20px;
+            gap: 60px;
+        }
+        &__consultant p {
+            margin: 6px 0 0 0;
+        }
+        &__photo {
+            min-width: stretch;
+            width: 100%;
+        }
+        &__form {
+            margin-top: 0;
+            max-width: 700px;
+        }
+    }
+
+    @media screen and (max-width: 1280px) {
+        margin-top: 30px;
+        &__wrapper {
+            gap: 70px;
+        }
+        &__img {
+            height: 796px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            img {
+                width: auto;
+                height: 100%;
+            }
+        }
+        &__cards {
+            gap: 40px;
+        }
+        &__consultants {
+            gap: 100px;
+        }
+    }
+
+    @media screen and (max-width: 1024px) {
+        &__wrapper {
+            grid-template-columns: 100%;
+            gap: 30px;
+        }
+        &__img {
+            margin: 0 auto;
+            max-width: 700px;
+            height: 753px;
+        }
+        &__text {
+            grid-row: 2;
+        }
+        &__title {
+            font-size: 28px;
+        }
+        &__subtitle {
+            font-size: 26px;
+        }
+        &__cards {
+            gap: 18px;
+            font-size: 15px;
+        }
+        &__consultants {
+            gap: 20px;
+        }
+        &__form {
+            max-width: stretch;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        &__img {
+            max-width: stretch;
+            height: 856px;
+        }
+        &__text {
+            font-size: 16px;
+        }
+        &__cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        &__consultants {
+            gap: 5px;
+        }
+        &__photo {
+            height: 160px;
+        }
+    }
+    @media screen and (max-width: 360px) {
+        margin-top: 25px;
+        &__img {
+            height: 409px;
+        }
+        &__consultants {
+            grid-template-columns: 100%;
+            gap: 20px;
+        }
+    }
+}
+

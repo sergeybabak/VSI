@@ -6,13 +6,14 @@
 body {
     position: relative;
     background: #FCFAF8;
+    color: var(--AB);
 }
 
 li {
     list-style: none;
 }
 
-ul {
+ul, h2 {
     margin: 0;
     padding: 0;
 }
@@ -21,6 +22,9 @@ a {
     color: inherit;
     text-decoration: none;
 }
+textarea {
+    resize: none;
+}
 
 .container {
     max-width: 1920px;
@@ -28,6 +32,129 @@ a {
     background: transparent;
 }
 
+.container__padding {
+    padding: 0 100px;
+    @media screen and (max-width: 1366px) {
+        padding: 0 80px;
+    }
+    @media screen and (max-width: 768px) {
+        padding: 0 50px;
+    }
+    @media screen and (max-width: 360px) {
+        padding: 0 17px;
+    }
+}
+
+.h1 {
+    padding-top: 75px;
+    font-size: 6.8vw;
+    text-transform: uppercase;
+
+    &__wrapper {
+        display: flex;
+        height: 130px;
+        align-items: center;
+        justify-content: center;
+        &-left {
+            justify-content: start;
+            margin-left: 100px;
+        }
+    }
+
+    &__line {
+        display: block;
+        width: 100%;
+        height: 5px;
+        background: var(--AB);
+    }
+
+    &__text {
+        margin: 0;
+        position: absolute;
+        color: var(--AB);
+        font-family: FiraSans;
+        font-weight: 200;
+        font-size: inherit;
+        background: var(--FC);
+    }
+    @media screen and (max-width: 1366px) {
+        padding-top: 30px;
+    }
+    @media screen and (max-width: 1280px) {
+        &__wrapper {
+            height: 85px;
+        }
+    }
+     @media screen and (max-width: 768px) {
+        &__wrapper {
+            &-left {
+                margin-left: 50px;
+            }
+        }
+     }
+    @media screen and (max-width: 360px) {
+        padding: 0;
+        margin-top: 40px;
+        font-size: 38px;
+        &__wrapper {
+            height: auto;
+            padding: 0 17px;
+            &-left {
+                margin-left: -20px;
+            }
+        }
+        padding: 0 17px;
+        &__line {
+            display: none;
+        }
+        &__text {
+            padding-left: 17px;
+        }
+        &_fsz27 {
+            font-size: 27px;
+            padding: 0;
+        }
+    }
+}
+
+.fsz-22 {
+    font-size: 22px;
+    @media screen and (max-width: 1366px) {
+        font-size: 17px;
+    }
+    @media screen and (max-width: 768px) {
+        font-size: 18px;
+    }
+    @media screen and (max-width: 360px) {
+        font-size: 16px;
+    }
+}
+
+// Затенение главного окна
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: rgba(2, 2, 2, 0.7);
+    transition: opacity 1s ease-in-out;
+    z-index: 1;
+}
+// для немигания элементов с transition при обновлении экрана
+.preload * {
+    transition: none !important;
+}
+
 .no-display {
     display: none;
+}
+
+.left-0 {
+    left: 0;
+}
+
+.not-visible {
+    opacity: 0;
+    pointer-events: none;
 }
